@@ -127,3 +127,9 @@ You can now test the servicemenu by selecting an image, right-clicking it, and c
 | Image | Image |
 | ----- | ----- |
 | ![Screenshot_20250307_115323](https://github.com/user-attachments/assets/35c10b76-34ed-4deb-b2b6-19ed5d9bd203) | ![Screenshot_20250307_115808](https://github.com/user-attachments/assets/48f428b3-b095-415b-bbd0-cf6fd7d5961d) |
+
+> [!NOTE]
+> You can install this script by using this command:
+> ```bash
+> curl -s "https://raw.githubusercontent.com/shvedes/awesome-kde/refs/heads/main/extras/kio-servicemenus/install.sh" | bash
+> ```
