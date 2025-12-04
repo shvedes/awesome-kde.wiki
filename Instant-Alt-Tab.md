@@ -1,5 +1,3 @@
-# Instant Alt-Tab Window
-
 By default, there is a slight delay (80-90 ms) between activating the window switching shortcut
 and the appearance of the tabbox window. This was done intentionally for cases when the user
 knows exactly which window they are switching to and presses the shortcut quickly.
